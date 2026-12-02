@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Handshot — Your Hands Are the Shutter</title>
-    <meta name="description" content="Hands-free photo and video for workouts, content creation, and travel. Raise your palm to snap. Thumbs up to switch modes. Your iPhone sees your gestures. Free for iPhone.">
+    <meta name="description" content="Hands-free photo and video for workouts, content creation, and travel. Raise your palm to snap. Thumbs up to switch modes. Your iPhone sees your gestures. $9.99 once, no subscription.">
     <meta property="og:title" content="Handshot — Your Hands Are the Shutter">
-    <meta property="og:description" content="Hands-free photo and video for workouts, content creation, and travel. Raise your palm to snap. Thumbs up to switch modes. Free for iPhone.">
+    <meta property="og:description" content="Hands-free photo and video for workouts, content creation, and travel. Raise your palm to snap. Thumbs up to switch modes. $9.99 once, no subscription.">
     <meta property="og:image" content="hero.png">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
@@ -501,9 +501,10 @@
         .pricing { text-align: center; position: relative; }
         .pricing-grid {
             display: grid;
-            grid-template-columns: repeat(5, 1fr);
+            grid-template-columns: 1fr;
             gap: 16px;
-            margin-top: 64px;
+            max-width: 420px;
+            margin: 64px auto 0;
             align-items: start;
         }
         .pricing-card {
@@ -766,9 +767,6 @@
 
         /* ── RESPONSIVE ── */
         @media (max-width: 1100px) {
-            .pricing-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
             .pricing-card.featured { transform: scale(1.02); }
             .pricing-card.featured:hover { transform: scale(1.04); }
         }
@@ -776,9 +774,6 @@
             .steps-grid,
             .use-case-grid {
                 grid-template-columns: 1fr;
-            }
-            .pricing-grid {
-                grid-template-columns: repeat(2, 1fr);
             }
             .features-grid { grid-template-columns: 1fr; }
             .hero-stats { gap: 24px; flex-wrap: wrap; }
@@ -820,7 +815,7 @@
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="#features">Features</a></li>
             <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#download" class="nav-cta">Download Free</a></li>
+            <li><a href="#download" class="nav-cta">Get Handshot</a></li>
         </ul>
     </div>
 </nav>
@@ -835,7 +830,7 @@
     <div class="hero-content">
         <div class="hero-badge">
             <span class="dot"></span>
-            Now available on the App Store
+            Pay once. Yours forever.
         </div>
         <h1>
             Your Hands Are<br>
@@ -847,7 +842,7 @@
             Open palm to <strong>snap</strong>. Thumbs up to <strong>switch modes</strong>. That simple.
         </p>
         <div class="hero-actions">
-            <a href="https://apps.apple.com/app/handshot/id6746253088" class="btn-primary" id="download">
+            <a href="https://apps.apple.com/app/id6763122288" class="btn-primary" id="download">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 Download for iPhone
             </a>
@@ -867,8 +862,8 @@
                 <div class="hero-stat-label">On-Device AI</div>
             </div>
             <div>
-                <div class="hero-stat-num">$0</div>
-                <div class="hero-stat-label">To Get Started</div>
+                <div class="hero-stat-num">$9.99</div>
+                <div class="hero-stat-label">Once. No Subscription.</div>
             </div>
         </div>
     </div>
@@ -980,7 +975,7 @@
                 <div class="feature-icon">🎬</div>
                 <div>
                     <h3>Hands-Free Video + Auto-Trim</h3>
-                    <p>Start recording with your palm. Handshot automatically cuts the part where your hand is still up, so your clips start clean. Perfect for gym sets and tutorials. Pro feature.</p>
+                    <p>Start recording with your palm. Handshot automatically cuts the part where your hand is still up, so your clips start clean. Perfect for gym sets and tutorials.</p>
                 </div>
             </div>
             <div class="feature-card reveal">
@@ -994,14 +989,14 @@
                 <div class="feature-icon">📸</div>
                 <div>
                     <h3>Burst Mode</h3>
-                    <p>Capture up to 6 rapid-fire photos per gesture. Pick the best frame later. Never miss the perfect expression. Pro feature.</p>
+                    <p>Capture up to 6 rapid-fire photos per gesture. Pick the best frame later. Never miss the perfect expression.</p>
                 </div>
             </div>
             <div class="feature-card reveal">
                 <div class="feature-icon">🔍</div>
                 <div>
                     <h3>Gesture Zoom Control</h3>
-                    <p>Pinch to zoom in, spread to zoom out. Frame your shot perfectly from across the room without touching the phone. Pro feature.</p>
+                    <p>Make a fist to zoom in. Flash a peace sign to zoom out. Frame your shot from across the room without touching the phone.</p>
                 </div>
             </div>
             <div class="feature-card reveal">
@@ -1036,7 +1031,7 @@
                 <div class="feature-icon">🚫</div>
                 <div>
                     <h3>No Ads. Ever.</h3>
-                    <p>Handshot will never show you ads. We make money from Pro subscriptions, not by selling your attention. Clean, focused, respectful.</p>
+                    <p>Handshot will never show you ads. You pay once for the app, and that's the whole business. No subscriptions, no selling your attention.</p>
                 </div>
             </div>
         </div>
@@ -1045,7 +1040,7 @@
             <div class="privacy-icon">🛡️</div>
             <div>
                 <h3>Your Privacy is Non-Negotiable</h3>
-                <p>Everything happens on your iPhone. Your photos, your camera feed, your hand movements &mdash; none of it ever leaves your device. We don't have servers. We don't collect data. We don't even know you exist &mdash; and we like it that way.</p>
+                <p>Hand detection runs entirely on your iPhone. Your photos, your videos, your camera feed and your hand movements never leave your device. The only thing we see is anonymous usage stats, like which features get used, so we know what to improve. No accounts, no ads, no tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
             </div>
         </div>
     </div>
@@ -1055,106 +1050,28 @@
 <section class="pricing" id="pricing">
     <div class="container">
         <span class="section-label">Simple Pricing</span>
-        <h2 class="section-title reveal">Start Free. Go Pro When You're Ready.</h2>
-        <p class="section-desc reveal" style="margin: 0 auto;">The free tier is genuinely useful. Pro unlocks the full gesture vocabulary, video recording, and smart capture features.</p>
+        <h2 class="section-title reveal">One Price. Everything Included.</h2>
+        <p class="section-desc reveal" style="margin: 0 auto;">No subscription, no ads, no upsells. Pay once and every feature is yours, including the ones we haven't built yet.</p>
 
         <div class="pricing-grid">
-            <!-- PRO WEEKLY — THE ANCHOR (highest per-unit cost, shown first) -->
-            <div class="pricing-card reveal">
-                <div class="pricing-tier">Pro Weekly</div>
-                <div class="pricing-price"><span class="currency">$</span>2<sup style="font-size:1.2rem">.99</sup></div>
-                <div class="pricing-period">per week</div>
-                <div class="pricing-equivalent">$155.48/year</div>
-                <ul class="pricing-features">
-                    <li><span class="check">&#10003;</span> Video recording + auto-trim</li>
-                    <li><span class="check">&#10003;</span> Burst mode + blur detection</li>
-                    <li><span class="check">&#10003;</span> All gestures unlocked</li>
-                    <li><span class="check">&#10003;</span> Watermark-free photos</li>
-                    <li><span class="check">&#10003;</span> 50-photo sessions</li>
-                    <li><span class="check">&#10003;</span> Custom countdowns 0-5s</li>
-                    <li><span class="check">&#10003;</span> <strong>All Pro features</strong></li>
-                    <li><span class="check">&#10003;</span> 3-day free trial</li>
-                </ul>
-                <a href="https://apps.apple.com/app/handshot/id6746253088" class="pricing-btn pricing-btn-outline">Try Free</a>
-            </div>
-
-            <!-- PRO MONTHLY -->
-            <div class="pricing-card reveal">
-                <div class="pricing-tier">Pro Monthly</div>
-                <div class="pricing-anchor"><span class="currency">$</span>12/mo</div>
-                <div class="pricing-price"><span class="currency">$</span>6<sup style="font-size:1.2rem">.99</sup></div>
-                <div class="pricing-period">per month</div>
-                <div class="pricing-savings">Save 42% vs weekly</div>
-                <ul class="pricing-features">
-                    <li><span class="check">&#10003;</span> Video recording + auto-trim</li>
-                    <li><span class="check">&#10003;</span> Burst mode + blur detection</li>
-                    <li><span class="check">&#10003;</span> All gestures unlocked</li>
-                    <li><span class="check">&#10003;</span> Watermark-free photos</li>
-                    <li><span class="check">&#10003;</span> 50-photo sessions</li>
-                    <li><span class="check">&#10003;</span> Custom countdowns 0-5s</li>
-                    <li><span class="check">&#10003;</span> <strong>All Pro features</strong></li>
-                    <li><span class="check">&#10003;</span> 7-day free trial</li>
-                </ul>
-                <a href="https://apps.apple.com/app/handshot/id6746253088" class="pricing-btn pricing-btn-outline">Start Pro Trial</a>
-            </div>
-
-            <!-- PRO ANNUAL — FEATURED (anchor makes this look like a steal) -->
             <div class="pricing-card featured reveal">
-                <div class="pricing-popular">Best Value</div>
-                <div class="pricing-tier">Pro Annual</div>
-                <div class="pricing-anchor"><span class="currency">$</span>155/yr</div>
-                <div class="pricing-price"><span class="currency">$</span>34<sup style="font-size:1.2rem">.99</sup></div>
-                <div class="pricing-period">per year</div>
-                <div class="pricing-savings">Save 77% vs weekly</div>
-                <ul class="pricing-features">
-                    <li><span class="check">&#10003;</span> Video recording + auto-trim</li>
-                    <li><span class="check">&#10003;</span> Burst mode + blur detection</li>
-                    <li><span class="check">&#10003;</span> All gestures unlocked</li>
-                    <li><span class="check">&#10003;</span> Watermark-free photos</li>
-                    <li><span class="check">&#10003;</span> 50-photo sessions</li>
-                    <li><span class="check">&#10003;</span> Custom countdowns 0-5s</li>
-                    <li><span class="check">&#10003;</span> <strong>All Pro features</strong></li>
-                    <li><span class="check">&#10003;</span> 7-day free trial</li>
-                    <li><span class="check">&#10003;</span> Just $2.92/mo</li>
-                </ul>
-                <a href="https://apps.apple.com/app/handshot/id6746253088" class="pricing-btn pricing-btn-primary">Go Annual &amp; Save</a>
-            </div>
-
-            <!-- PRO LIFETIME -->
-            <div class="pricing-card lifetime reveal">
-                <div class="pricing-popular" style="background: linear-gradient(135deg, #F59E0B, #D97706);">Pay Once</div>
-                <div class="pricing-tier">Pro Lifetime</div>
-                <div class="pricing-anchor"><span class="currency">$</span>155+/yr</div>
-                <div class="pricing-price"><span class="currency">$</span>69<sup style="font-size:1.2rem">.99</sup></div>
+                <div class="pricing-popular">Pay Once</div>
+                <div class="pricing-tier">Handshot Lifetime</div>
+                <div class="pricing-price"><span class="currency">$</span>9<sup style="font-size:1.2rem">.99</sup></div>
                 <div class="pricing-period">one-time purchase</div>
-                <div class="pricing-savings">Pays for itself in 5 months</div>
                 <ul class="pricing-features">
-                    <li><span class="check">&#10003;</span> All current + future features</li>
-                    <li><span class="check">&#10003;</span> <strong>All Pro features forever</strong></li>
-                    <li><span class="check">&#10003;</span> No recurring charges</li>
-                    <li><span class="check">&#10003;</span> Support indie development</li>
+                    <li><span class="check">&#10003;</span> Every gesture: photo, video, mode switch, zoom</li>
+                    <li><span class="check">&#10003;</span> Hands-free video with auto-trim</li>
+                    <li><span class="check">&#10003;</span> Burst mode and blur detection</li>
+                    <li><span class="check">&#10003;</span> Countdowns from instant to 3 seconds</li>
+                    <li><span class="check">&#10003;</span> Up to 50 photos per session</li>
+                    <li><span class="check">&#10003;</span> No watermark, no ads</li>
+                    <li><span class="check">&#10003;</span> <strong>All future features included</strong></li>
                 </ul>
-                <a href="https://apps.apple.com/app/handshot/id6746253088" class="pricing-btn pricing-btn-lifetime">Own It Forever</a>
-            </div>
-
-            <!-- FREE (moved last — after seeing paid prices, free feels limited) -->
-            <div class="pricing-card reveal">
-                <div class="pricing-tier">Free</div>
-                <div class="pricing-price"><span class="currency">$</span>0</div>
-                <div class="pricing-period">forever</div>
-                <ul class="pricing-features">
-                    <li><span class="check">&#10003;</span> On-device AI processing</li>
-                    <li><span class="check">&#10003;</span> Open hand photo capture</li>
-                    <li><span class="check">&#10003;</span> Haptic & audio feedback</li>
-                    <li><span class="check">&#10003;</span> 0s or 3s countdown</li>
-                    <li><span class="check">&#10003;</span> 10-photo sessions</li>
-                    <li class="disabled"><span class="cross">&#10007;</span> Video recording</li>
-                    <li class="disabled"><span class="cross">&#10007;</span> Zoom gestures</li>
-                    <li class="disabled"><span class="cross">&#10007;</span> Watermark-free photos</li>
-                </ul>
-                <a href="https://apps.apple.com/app/handshot/id6746253088" class="pricing-btn pricing-btn-outline">Download Free</a>
+                <a href="https://apps.apple.com/app/id6763122288" class="pricing-btn pricing-btn-primary">Get Handshot</a>
             </div>
         </div>
+        <p class="reveal" style="color: var(--text-muted); font-size: 0.85rem; margin-top: 24px;">Price shown in US dollars. Your local App Store price may differ.</p>
     </div>
 </section>
 
@@ -1163,11 +1080,11 @@
     <div class="final-cta-bg"></div>
     <div class="container">
         <h2 class="reveal">Your Hands Are<br><span class="gradient-text" style="background: var(--gradient-hero); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">the Only Remote You Need.</span></h2>
-        <p class="reveal">Record your workouts. Film your content. Capture every trip. Open palm to shoot. Thumbs up to switch. Free on iPhone.</p>
+        <p class="reveal">Record your workouts. Film your content. Capture every trip. Open palm to shoot. Thumbs up to switch. $9.99 once on iPhone.</p>
         <div class="hero-actions reveal">
-            <a href="https://apps.apple.com/app/handshot/id6746253088" class="btn-primary">
+            <a href="https://apps.apple.com/app/id6763122288" class="btn-primary">
                 <svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                Download for iPhone &mdash; It's Free
+                Get Handshot for iPhone
             </a>
         </div>
         <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 16px;">Requires iOS 18.0 or later. iPhone only.</p>
@@ -1188,7 +1105,7 @@
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
         </ul>
-        <div class="footer-copy">&copy; 2026 Make Things LLC. All rights reserved.</div>
+        <div class="footer-copy">&copy; 2026 Making Things LLC. All rights reserved.</div>
     </div>
 </footer>
 

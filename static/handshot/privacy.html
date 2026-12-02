@@ -294,11 +294,11 @@
 
     <div class="policy-header">
         <h1>Privacy Policy</h1>
-        <p class="effective-date">Effective Date: March 24, 2026</p>
+        <p class="effective-date">Effective Date: December 2, 2026</p>
     </div>
 
     <p class="policy-intro">
-        Handshot is built by Make Things LLC ("we," "us," or "our"). We believe your camera, your photos, and your hands are nobody's business but yours. This Privacy Policy explains how Handshot (the "App") handles your information. The short version: almost nothing leaves your device.
+        Handshot is built by Making Things LLC ("we," "us," or "our"). We believe your camera, your photos, and your hands are nobody's business but yours. This Privacy Policy explains how Handshot (the "App") handles your information. The short version: your photos, videos, camera feed and hand movements never leave your iPhone. We collect a small amount of anonymous usage data to understand how the App is used.
     </p>
 
     <!-- 1. Information We Collect -->
@@ -306,43 +306,52 @@
         <h2>1. Information We Collect</h2>
 
         <div class="highlight-box">
-            <p>Handshot collects virtually no personal information. We do not require account creation, login credentials, email addresses, or any form of registration to use the App.</p>
+            <p>Handshot does not require an account, login, email address, or any form of registration. We never collect your photos, videos, camera images, or hand data.</p>
         </div>
+
+        <h3>Usage Analytics</h3>
+        <p>
+            The App sends anonymous usage events to our analytics provider, Amplitude, so we can see which features are used and where people get stuck. This includes:
+        </p>
+        <ul>
+            <li><strong>App activity:</strong> events such as opening the App, finishing the introduction, taking a photo, starting or stopping a video, changing a setting, or viewing the purchase screen, along with simple details like which gesture or camera mode was used and how many photos were in a session</li>
+            <li><strong>Purchase events:</strong> whether a purchase was started, completed, restored, or failed, and which product it was. We never see your payment details</li>
+            <li><strong>Diagnostics:</strong> the category of an error when something goes wrong, such as a failed save</li>
+            <li><strong>Identifiers:</strong> a random ID created by the App when you first open it and stored on your iPhone, plus Apple's identifier for vendors. These let us count events from the same install. They are not tied to your name, email, or Apple ID</li>
+            <li><strong>Device information:</strong> your iPhone model, iOS version, App version, and language</li>
+            <li><strong>Approximate location:</strong> Amplitude receives your IP address with each request and uses it to estimate your country and city. We do not collect precise location or GPS data</li>
+        </ul>
 
         <h3>Information We Do Not Collect</h3>
         <ul>
-            <li>No names, email addresses, or contact information</li>
-            <li>No photos, videos, or image data</li>
-            <li>No hand detection data, gesture data, or biometric information</li>
-            <li>No location or GPS data</li>
-            <li>No device identifiers for tracking purposes</li>
-            <li>No browsing history or usage analytics sent to our servers</li>
-            <li>No third-party analytics, advertising, or tracking SDKs</li>
+            <li>No names, email addresses, phone numbers, or contact information</li>
+            <li>No photos, videos, or camera images</li>
+            <li>No hand, face, or body data of any kind</li>
+            <li>No precise location or GPS data</li>
+            <li>No advertising identifier (IDFA), and no tracking across other companies' apps or websites</li>
         </ul>
 
         <h3>Information Handled by Apple</h3>
         <p>
-            If you purchase a subscription or make an in-app purchase, that transaction is processed entirely by Apple through the App Store. Apple may collect transaction-related data as described in <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. We receive only the information necessary to verify your purchase status (such as whether you have an active subscription), and this is handled on-device through Apple's StoreKit 2 framework.
+            Your purchase is processed entirely by Apple through the App Store. Apple may collect transaction-related data as described in <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. The App checks whether you own Handshot using Apple's StoreKit 2 framework on your device.
         </p>
 
         <h3>On-Device Preferences</h3>
         <p>
-            The App stores your settings and preferences (such as countdown duration, haptic feedback toggles, and camera mode) locally on your device using standard iOS storage mechanisms. This data never leaves your device and is not transmitted to us or any third party.
+            The App stores your settings and preferences (such as countdown duration, haptic feedback toggles, and camera mode) locally on your device. These stay on your device.
         </p>
     </div>
 
     <!-- 2. How We Use Information -->
     <div class="policy-section">
         <h2>2. How We Use Information</h2>
-        <p>
-            Because we collect virtually no personal information, our use of data is minimal:
-        </p>
         <ul>
-            <li><strong>Purchase verification:</strong> We use on-device purchase status from Apple's StoreKit 2 to determine whether Pro features should be unlocked. This check happens entirely on your device.</li>
-            <li><strong>App preferences:</strong> Your locally stored settings are used solely to customize your experience within the App.</li>
+            <li><strong>Improving the App:</strong> We use usage analytics to understand which features are used, find bugs, and decide what to build next.</li>
+            <li><strong>Purchase verification:</strong> The App uses Apple's StoreKit 2 on your device to check whether you have bought Handshot and unlock the camera.</li>
+            <li><strong>App preferences:</strong> Your locally stored settings are used only to customize your experience within the App.</li>
         </ul>
         <p>
-            We do not sell, rent, share, or monetize any user data. We do not display advertisements. We never will.
+            We do not sell, rent, or share your data for advertising. We do not display advertisements. We never will.
         </p>
     </div>
 
@@ -351,21 +360,20 @@
         <h2>3. Camera and Hand Detection</h2>
 
         <div class="highlight-box">
-            <p>All camera processing and hand gesture recognition happens entirely on your device. No image data, video frames, or hand landmark coordinates are ever transmitted off your device.</p>
+            <p>All camera processing and gesture recognition happens entirely on your device. No camera frames, images, or hand, face, or body data are ever sent off your device.</p>
         </div>
 
         <h3>How It Works</h3>
         <p>
-            Handshot uses your device's camera to display a live preview and capture photos or videos. The App uses Apple's Vision framework (<code>VNDetectHumanHandPoseRequest</code>) to detect hand poses in the camera feed. This allows you to use hand gestures to control the camera.
+            Handshot uses your device's camera to show a live preview and capture photos or videos. It uses Apple's Vision framework to detect hand poses in the camera feed so you can control the camera with gestures. To respond only to the phone's owner when several people are in frame, the App also uses Vision on your device to detect body poses and face positions and work out which person's hand to follow.
         </p>
 
         <h3>What Stays on Your Device</h3>
         <ul>
-            <li>All camera frames are processed in real time on your device's neural engine and CPU</li>
-            <li>Hand landmark coordinates (joint positions) are computed on-device and used only to recognize gestures</li>
-            <li>No camera frames, processed images, or hand pose data are stored, logged, or transmitted anywhere</li>
-            <li>Hand detection data is discarded immediately after each frame is processed</li>
-            <li>The App does not perform facial recognition, body tracking, or any biometric identification</li>
+            <li>All camera frames are processed in real time on your device</li>
+            <li>Hand, body, and face positions are computed on-device and used only to recognize gestures and pick the person in control</li>
+            <li>This data is kept in memory only while the camera is running and is never saved or transmitted</li>
+            <li>The App does not identify who anyone is. It does not perform facial recognition or create face prints</li>
         </ul>
 
         <h3>Camera Permission</h3>
@@ -378,29 +386,25 @@
     <div class="policy-section">
         <h2>4. Photos and Videos</h2>
         <p>
-            When you capture a photo or video with Handshot, the media is saved directly to your device's photo library using Apple's PhotoKit framework. We request add-only access to your photo library, meaning:
+            Photos and videos you capture are kept in the App's private storage on your iPhone so you can review them in the App's gallery. Nothing you capture is ever uploaded to us or to any third party.
         </p>
         <ul>
-            <li>Handshot can save new photos and videos to your library</li>
-            <li>Handshot cannot read, browse, modify, or delete your existing photos or videos</li>
-            <li>Your captured media is never uploaded to our servers or any third-party service</li>
-            <li>Your captured media is never processed off-device</li>
+            <li><strong>Saving to Photos:</strong> When you keep a capture, the App saves it to your photo library. By default it asks only for add-only access, which lets it save new items but not see your existing library.</li>
+            <li><strong>Save to Photos setting (optional):</strong> If you turn on automatic saving, the App asks for full photo library access so that deleting a capture in Handshot can also remove the copy it saved to Photos. iOS asks you to confirm each deletion. If you never turn this on, the App stays on add-only access.</li>
+            <li><strong>Recently Deleted:</strong> Captures you delete in the App stay in its Recently Deleted list for 7 days so you can restore them, and are then permanently removed.</li>
+            <li><strong>Removing everything:</strong> Deleting the App removes everything in its private storage. Items already saved to your photo library stay there.</li>
         </ul>
-        <p>
-            You have full control over your photos and videos through Apple's Photos app. Handshot does not maintain a separate copy or database of your captured media.
-        </p>
     </div>
 
-    <!-- 5. In-App Purchases -->
+    <!-- 5. In-App Purchase -->
     <div class="policy-section">
-        <h2>5. In-App Purchases</h2>
+        <h2>5. In-App Purchase</h2>
         <p>
-            Handshot offers optional in-app purchases (weekly, monthly, annual subscriptions, and a lifetime purchase) to unlock Pro features. All purchase transactions are handled entirely by Apple through the App Store.
+            Handshot is unlocked with a single one-time in-app purchase. The transaction is handled entirely by Apple through the App Store.
         </p>
         <ul>
             <li>We do not process, store, or have access to your payment information (credit card numbers, billing address, etc.)</li>
             <li>Purchase verification is performed on-device using Apple's StoreKit 2 framework</li>
-            <li>Subscription management (renewal, cancellation) is handled through your Apple ID account settings</li>
             <li>We do not operate our own payment servers or billing infrastructure</li>
         </ul>
         <p>
@@ -411,16 +415,15 @@
     <!-- 6. Third-Party Services -->
     <div class="policy-section">
         <h2>6. Third-Party Services</h2>
-        <p>
-            Handshot does not integrate any third-party analytics, advertising, crash reporting, or tracking services. The only third-party involvement is Apple, which provides:
-        </p>
         <ul>
-            <li><strong>App Store and StoreKit 2:</strong> For processing in-app purchases and subscriptions</li>
-            <li><strong>Vision framework:</strong> Apple's on-device machine learning framework for hand pose detection (runs entirely on your device)</li>
-            <li><strong>PhotoKit:</strong> Apple's framework for saving media to your photo library</li>
+            <li><strong>Amplitude (analytics):</strong> Receives the usage events, identifiers, device information, and IP address described in Section 1. Amplitude processes this data on our behalf to provide analytics. See <a href="https://amplitude.com/privacy" target="_blank" rel="noopener">Amplitude's Privacy Notice</a>.</li>
+            <li><strong>Apple App Store and StoreKit 2:</strong> For processing your in-app purchase</li>
+            <li><strong>Apple Vision framework:</strong> Apple's on-device machine learning for hand, body, and face detection. It runs entirely on your device</li>
+            <li><strong>Apple PhotoKit:</strong> Apple's framework for saving media to your photo library</li>
+            <li><strong>Our website:</strong> The App downloads a small settings file from getmakingthings.com. Like any web request, this exposes your IP address to our website host. It sends no personal information</li>
         </ul>
         <p>
-            All of these are native Apple frameworks that run on your device. None of them transmit your personal data to us. Apple's own data practices are governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
+            Apple's own data practices are governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
         </p>
     </div>
 
@@ -428,41 +431,29 @@
     <div class="policy-section">
         <h2>7. Children's Privacy</h2>
         <p>
-            Handshot is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. Since Handshot collects virtually no personal information from any user, there is minimal risk. However, if you believe a child under 13 has somehow provided personal information through the App, please contact us at <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a> and we will take appropriate action.
+            Handshot is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the App, please contact us at <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a> and we will take appropriate action.
         </p>
     </div>
 
-    <!-- 8. Data Security -->
+    <!-- 8. Data Security and Retention -->
     <div class="policy-section">
-        <h2>8. Data Security</h2>
+        <h2>8. Data Security and Retention</h2>
         <p>
-            Your privacy is protected by design. Because Handshot processes everything on-device and does not transmit data to external servers, your information benefits from the security measures built into iOS, including:
-        </p>
-        <ul>
-            <li>Apple's hardware-level encryption and Secure Enclave</li>
-            <li>iOS app sandboxing, which prevents other apps from accessing Handshot's data</li>
-            <li>App Store review and code signing to ensure app integrity</li>
-            <li>On-device processing that eliminates the risk of server-side data breaches</li>
-        </ul>
-        <p>
-            We do not operate servers that store your personal data, so there is no centralized database that could be compromised.
+            Your photos, videos, and camera data are protected by the security built into iOS, including hardware encryption and app sandboxing, because they never leave your device. Usage analytics are sent to Amplitude over encrypted connections and kept only as long as we need them to understand how the App is used.
         </p>
     </div>
 
     <!-- 9. Your Rights -->
     <div class="policy-section">
         <h2>9. Your Rights</h2>
-        <p>
-            Because Handshot does not collect or store personal data on our servers, traditional data rights requests (access, deletion, portability) do not apply in the typical sense. However, you have full control over your data:
-        </p>
         <ul>
             <li><strong>Camera access:</strong> You can revoke camera permission at any time in Settings &gt; Privacy &amp; Security &gt; Camera</li>
             <li><strong>Photo library access:</strong> You can manage photo library permissions in Settings &gt; Privacy &amp; Security &gt; Photos</li>
-            <li><strong>App data:</strong> You can delete all locally stored preferences and data by uninstalling the App</li>
-            <li><strong>Subscriptions:</strong> You can manage or cancel subscriptions through Settings &gt; Apple ID &gt; Subscriptions</li>
+            <li><strong>App data:</strong> You can delete all locally stored captures, preferences, and data by uninstalling the App</li>
+            <li><strong>Analytics data:</strong> Because analytics are tied to a random ID rather than to you, we usually cannot find your records by name or email. If you would like your analytics data deleted, email us and we will help you find your install's ID</li>
         </ul>
         <p>
-            If you are located in the European Economic Area (EEA), California, or another jurisdiction with specific data protection laws, and you have questions about your rights, please contact us at <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a>.
+            If you are located in the European Economic Area (EEA), the United Kingdom, California, or another jurisdiction with specific data protection laws, you may have rights to access, correct, or delete your data. Contact us at <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a> and we will respond within the time the law requires.
         </p>
     </div>
 
@@ -470,10 +461,7 @@
     <div class="policy-section">
         <h2>10. Changes to This Policy</h2>
         <p>
-            We may update this Privacy Policy from time to time to reflect changes in the App or applicable law. When we make changes, we will update the "Effective Date" at the top of this page. We encourage you to review this policy periodically.
-        </p>
-        <p>
-            If we ever make a material change that significantly affects how your data is handled (for example, if we were to introduce server-side features), we will provide prominent notice within the App before the change takes effect.
+            We may update this Privacy Policy from time to time to reflect changes in the App or applicable law. When we make changes, we will update the "Effective Date" at the top of this page. If we make a material change to how your data is handled, we will give notice within the App before the change takes effect.
         </p>
     </div>
 
@@ -484,7 +472,7 @@
             If you have any questions, concerns, or requests regarding this Privacy Policy or Handshot's data practices, please contact us:
         </p>
         <div class="contact-block">
-            <p><strong>Make Things LLC</strong></p>
+            <p><strong>Making Things LLC</strong></p>
             <p>239 Fourth Ave, Ste 1401 #8376</p>
             <p>Pittsburgh, Pennsylvania 15222</p>
             <p>United States</p>
@@ -506,7 +494,7 @@
             <li><a href="terms.html">Terms of Service</a></li>
             <li><a href="support.html">Support</a></li>
         </ul>
-        <div class="footer-copy">&copy; 2026 Make Things LLC. All rights reserved.</div>
+        <div class="footer-copy">&copy; 2026 Making Things LLC. All rights reserved.</div>
     </div>
 </footer>
 
