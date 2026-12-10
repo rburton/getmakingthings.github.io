@@ -338,3 +338,23 @@ h3 { font-size: 1.25rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
 }
+
+/* === Seasonal: Santa Hotline showcase === */
+.showcase { background: radial-gradient(60% 60% at 15% 0%, rgba(80, 200, 170, .18), transparent 70%), linear-gradient(160deg, #0b1533, #1b3170); color: #fff; padding-block: clamp(56px, 8vw, 96px); overflow: hidden; }
+.showcase__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 64px); align-items: center; }
+.showcase__app { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.showcase__app img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0, 0, 0, .35); }
+.showcase__app p { color: #ffcf5a; font-weight: 800; font-size: 1.125rem; }
+.showcase__title { font-size: clamp(2rem, 4.2vw, 3rem); color: #fff; }
+.showcase__list { display: grid; gap: 14px; margin-bottom: 32px; }
+.showcase__list li { color: #d7def2; padding-left: 28px; position: relative; }
+.showcase__list li::before { content: "★"; position: absolute; left: 0; color: #ffcf5a; }
+.showcase__list strong { color: #fff; }
+.showcase__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.showcase__badge img { height: 50px; width: auto; }
+.btn--sun { background: #ffcf5a; color: #14203f; }
+.btn--sun:hover { background: #ffe08f; color: #14203f; }
+.showcase__shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: center; }
+.showcase__shots img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 24px 48px -16px rgba(0, 0, 0, .6); }
+.showcase__shots img:nth-child(2) { transform: translateY(-24px) scale(1.06); z-index: 1; position: relative; }
+@media (max-width: 860px) { .showcase__inner { grid-template-columns: minmax(0, 1fr); } .showcase__shots { margin-top: 32px; } }
