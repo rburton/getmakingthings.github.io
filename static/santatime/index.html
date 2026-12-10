@@ -127,7 +127,7 @@
     .gallery{--edge:max(max(5vw,18px),calc((100vw - 1180px)/2 + max(5vw,18px)));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--edge);padding:36px var(--edge) 18px;scrollbar-width:none}
     .gallery::-webkit-scrollbar{display:none}
     .gallery figure{flex:none;width:clamp(220px,24vw,270px);margin:0;scroll-snap-align:start}
-    .gallery img{width:100%;aspect-ratio:540/1173;border-radius:26px;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+    .gallery img{width:100%;height:auto;aspect-ratio:540/1173;object-fit:cover;border-radius:26px;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
 
     /* Snow (light) bands */
     .light{background:var(--snow);color:var(--ink)}
