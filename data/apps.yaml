@@ -1,5 +1,11 @@
 # Apps shown on the homepage and the /apps/ listing.
 # kids: true marks apps made for children.
+- name: Santa Hotline
+  url: /santatime/
+  icon: /santatime/assets/img/app-icon.jpg
+  tagline: Christmas video calls from Santa and friends, and a phone call with Santa himself.
+  color: "#C8212D"
+  kids: true
 - name: Wobbly
   url: /wobbly/
   icon: /wobbly/assets/app-icon-light.png

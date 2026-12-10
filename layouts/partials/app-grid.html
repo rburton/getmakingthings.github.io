@@ -1,5 +1,5 @@
 <ul class="app-grid">
-  {{ range site.Data.apps }}
+  {{ range hugo.Data.apps }}
     <li>
       <a href="{{ .url }}" class="app-card">
         {{ with .icon }}
