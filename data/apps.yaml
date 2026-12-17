@@ -6,6 +6,12 @@
   tagline: Christmas video calls from Santa and friends, and a phone call with Santa himself.
   color: "#C8212D"
   kids: true
+- name: Handshot
+  url: /handshot/
+  icon: /handshot/app-icon.png
+  tagline: Hands-free photos and video. Raise your palm and your iPhone takes the shot.
+  color: "#7C3AED"
+  kids: false
 - name: Wobbly
   url: /wobbly/
   icon: /wobbly/assets/app-icon-light.png
