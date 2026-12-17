@@ -12,6 +12,12 @@
   tagline: Hands-free photos and video. Raise your palm and your iPhone takes the shot.
   color: "#7C3AED"
   kids: false
+- name: Flushable
+  url: /flushable/
+  icon: /flushable/assets/icon-512.png
+  tagline: Clean up your camera roll in a five-minute sit. Nothing is deleted until you say so.
+  color: "#F0705A"
+  kids: false
 - name: Wobbly
   url: /wobbly/
   icon: /wobbly/assets/app-icon-light.png
