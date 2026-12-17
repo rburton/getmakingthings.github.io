@@ -1,575 +1,400 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StoryGlow — Turn Any Children's Book Into a Read-Aloud Adventure</title>
-  <meta name="description" content="Scan your child's favorite books, and StoryGlow reads them aloud with word-by-word highlighting. Works with any physical children's book. Free to try.">
-  <meta name="keywords" content="read aloud, children's books, kids reading app, book scanner, dyslexia reading, learn to read, bedtime stories, story time, narration app">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StoryGlow: Your Child's Own Books, Read Aloud</title>
+  <meta name="description" content="StoryGlow turns the picture books on your shelf into read-aloud books. Photograph the pages and StoryGlow narrates them on your iPhone or iPad, lighting up each word as it is read. Works offline. No account, no ads, no tracking.">
+  <meta name="theme-color" content="#F8F4FF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1C1A2E" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://www.getmakingthings.com/storyglow/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="StoryGlow — Turn Any Children's Book Into a Read-Aloud Adventure">
-  <meta property="og:description" content="Scan your child's favorite books, and StoryGlow reads them aloud with word-by-word highlighting. Works with any physical book.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/og-image.png">
+  <meta property="og:site_name" content="StoryGlow">
+  <meta property="og:title" content="StoryGlow: Your Child's Own Books, Read Aloud">
+  <meta property="og:description" content="Photograph the pages of the books you own and StoryGlow reads them aloud, lighting up each word as it is spoken.">
+  <meta property="og:url" content="https://www.getmakingthings.com/storyglow/">
+  <meta property="og:image" content="https://www.getmakingthings.com/storyglow/images/app-icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="The StoryGlow app icon: a purple owl shaped like a book">
+  <meta name="twitter:card" content="summary">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="StoryGlow — Read-Aloud Adventures for Every Book">
-  <meta name="twitter:description" content="Scan any children's book. AI reads it aloud with word-by-word highlighting.">
-
-  <!-- Apple Smart Banner -->
-  <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/favicon.png">
-
-  <!-- Styles -->
+  <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
 
-  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
     "name": "StoryGlow",
-    "operatingSystem": "iOS",
-    "applicationCategory": "EducationApplication",
+    "url": "https://www.getmakingthings.com/storyglow/",
+    "image": "https://www.getmakingthings.com/storyglow/images/app-icon-512.png",
+    "description": "StoryGlow turns the physical children's books you own into read-aloud books. A parent photographs the pages; StoryGlow recognises the text on the device and narrates it with word-by-word highlighting.",
+    "operatingSystem": "iOS 18.6 or later, iPadOS 18.6 or later",
+    "applicationCategory": "EducationalApplication",
+    "applicationSubCategory": "Kids",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "audience": {
+      "@type": "PeopleAudience",
+      "suggestedMinAge": 3,
+      "suggestedMaxAge": 7,
+      "audienceType": "Young children reading together with a parent"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Making Things LLC",
+      "url": "https://www.getmakingthings.com/",
+      "email": "support@getmakingthings.com"
+    },
     "offers": [
       {
         "@type": "Offer",
+        "name": "Free",
+        "description": "Up to 3 books, with every feature and every voice.",
         "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free tier — 3 books"
+        "priceCurrency": "USD"
       },
       {
         "@type": "Offer",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "description": "Monthly subscription"
+        "name": "StoryGlow Pro (monthly)",
+        "description": "Unlimited books. Auto-renewing monthly subscription with a 7-day free trial for new subscribers.",
+        "price": "3.99",
+        "priceCurrency": "USD"
       },
       {
         "@type": "Offer",
-        "price": "79.99",
-        "priceCurrency": "USD",
-        "description": "Annual subscription"
+        "name": "StoryGlow Pro (yearly)",
+        "description": "Unlimited books. Auto-renewing yearly subscription with a 7-day free trial for new subscribers.",
+        "price": "29.99",
+        "priceCurrency": "USD"
       }
-    ],
-    "description": "Turn any physical children's book into an interactive, narrated reading experience with word-level highlighting.",
-    "screenshot": "images/screenshot-reader.png"
+    ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ==========================================
-       HERO SECTION
-       ========================================== -->
-  <section class="hero" id="top">
-    <div class="hero__bg">
-      <img src="images/hero-bg.png" alt="" loading="eager">
-    </div>
-    <div class="container">
-      <div class="hero__content">
-        <h1 class="hero__title">
-          <span class="highlight">StoryGlow</span> — Turn Any Children's Book Into a Read-Aloud Adventure
-        </h1>
-        <p class="hero__subtitle">
-          Scan your child's favorite books, and StoryGlow reads them aloud with word-by-word highlighting. Every book becomes interactive.
-        </p>
-        <div class="hero__cta-group">
-          <a href="https://apps.apple.com/app/storyglow/idYOUR_APP_ID" class="btn btn--cta btn--large">Get StoryGlow Free</a>
-          <a href="#how-it-works" class="btn btn--outline">See How It Works</a>
-        </div>
-        <div class="hero__trust">
-          <span class="hero__trust-item">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            Free to try — no credit card
-          </span>
-          <span class="hero__trust-item">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            Works with any book
-          </span>
-          <span class="hero__trust-item">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            100% offline capable
-          </span>
-        </div>
-      </div>
-      <div class="hero__visual">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-reader.png" alt="StoryGlow app showing a children's book with highlighted words during narration">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       BENEFITS SECTION
-       ========================================== -->
-  <section class="benefits" id="benefits">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">Why StoryGlow</span>
-        <h2 class="section-title">Your child's bookshelf, brought to life</h2>
-        <p class="section-subtitle">StoryGlow is the only app that turns physical children's books into interactive, narrated reading experiences.</p>
-      </div>
-      <div class="benefits__grid">
-        <div class="benefit-card fade-in">
-          <div class="benefit-card__icon">📚</div>
-          <h3 class="benefit-card__title">Works with any book</h3>
-          <p class="benefit-card__text">No catalog limits. No approved titles list. Use the books your child already loves — just point your camera and scan.</p>
-        </div>
-        <div class="benefit-card fade-in">
-          <div class="benefit-card__icon">🎙️</div>
-          <h3 class="benefit-card__title">AI reads so you don't have to</h3>
-          <p class="benefit-card__text">Natural-sounding narration reads every page aloud. Perfect for busy evenings, bedtime, or when your child wants to read independently.</p>
-        </div>
-        <div class="benefit-card fade-in">
-          <div class="benefit-card__icon">✨</div>
-          <h3 class="benefit-card__title">Children learn while listening</h3>
-          <p class="benefit-card__text">Words highlight in real-time as they're spoken. Your child follows along naturally, building reading skills without even trying.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       HOW IT WORKS
-       ========================================== -->
-  <section class="how-it-works" id="how-it-works">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">How It Works</span>
-        <h2 class="section-title">Three steps to storytime magic</h2>
-      </div>
-      <div class="steps">
-        <div class="step fade-in">
-          <div class="step__content">
-            <span class="step__number">1</span>
-            <h3 class="step__title">Scan</h3>
-            <p class="step__text">Open any children's book and point your camera. StoryGlow captures each page with automatic perspective correction and instantly recognizes the text.</p>
-          </div>
-          <div class="step__image">
-            <img src="images/step-scan.png" alt="Parent scanning a children's book with their phone" loading="lazy">
-          </div>
-        </div>
-        <div class="step fade-in">
-          <div class="step__content">
-            <span class="step__number">2</span>
-            <h3 class="step__title">Listen</h3>
-            <p class="step__text">AI narration reads the story aloud with warm, natural-sounding voices. Words highlight one by one in golden glow, so your child can follow along effortlessly.</p>
-          </div>
-          <div class="step__image">
-            <img src="images/step-listen.png" alt="Child listening to a story with headphones in a cozy reading nook" loading="lazy">
-          </div>
-        </div>
-        <div class="step fade-in">
-          <div class="step__content">
-            <span class="step__number">3</span>
-            <h3 class="step__title">Learn</h3>
-            <p class="step__text">Tap any word to hear it spoken. Pages turn with a satisfying curl animation. Your child builds vocabulary and reading confidence through play — no lessons required.</p>
-          </div>
-          <div class="step__image">
-            <img src="images/step-learn.png" alt="Child's finger pointing at a word in a colorful picture book" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       FEATURES
-       ========================================== -->
-  <section class="features" id="features">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">Features</span>
-        <h2 class="section-title">Everything a reading app should be</h2>
-        <p class="section-subtitle">Built for children, designed for parents. No ads, no distractions — just a beautiful reading experience.</p>
-      </div>
-      <div class="features__grid">
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">💡</div>
-          <div>
-            <h3 class="feature-card__title">Word-by-word highlighting</h3>
-            <p class="feature-card__text">Golden highlights follow the narration in real time, synced at 60fps. Your child sees exactly which word is being spoken.</p>
-          </div>
-        </div>
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">👆</div>
-          <div>
-            <h3 class="feature-card__title">Tap any word</h3>
-            <p class="feature-card__text">Curious about a word? Just tap it. StoryGlow speaks it aloud with a sparkle animation — learning through play.</p>
-          </div>
-        </div>
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">📖</div>
-          <div>
-            <h3 class="feature-card__title">Real page turns</h3>
-            <p class="feature-card__text">Pages curl like a real book with a satisfying sound. Narration pauses mid-turn and resumes seamlessly on the next page.</p>
-          </div>
-        </div>
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">🔤</div>
-          <div>
-            <h3 class="feature-card__title">Dyslexia-friendly</h3>
-            <p class="feature-card__text">Toggle OpenDyslexic font with one tap. Designed to make reading more accessible and comfortable for every child.</p>
-          </div>
-        </div>
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">🔒</div>
-          <div>
-            <h3 class="feature-card__title">Parent mode</h3>
-            <p class="feature-card__text">Protected by Face ID or PIN. Manage your library, view reading insights, and adjust settings — kids can't access parent controls.</p>
-          </div>
-        </div>
-        <div class="feature-card fade-in">
-          <div class="feature-card__icon">📶</div>
-          <div>
-            <h3 class="feature-card__title">Works offline</h3>
-            <p class="feature-card__text">No internet required after scanning. Read anywhere — in the car, on a plane, or at grandma's house with no Wi-Fi.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       COMPARISON
-       ========================================== -->
-  <section class="comparison" id="compare">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">Compare</span>
-        <h2 class="section-title">Why parents choose StoryGlow</h2>
-        <p class="section-subtitle">The only app that combines physical book scanning, AI narration, and word-level interaction.</p>
-      </div>
-      <div class="comparison-table-wrapper fade-in">
-        <table class="comparison-table">
-          <thead>
-            <tr>
-              <th>Feature</th>
-              <th class="highlight-col">StoryGlow</th>
-              <th>Novel Effect</th>
-              <th>Vooks</th>
-              <th>Epic</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Works with ANY physical book</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-            </tr>
-            <tr>
-              <td>AI narration reads to your child</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td>Pre-recorded only</td>
-              <td>Pre-recorded only</td>
-            </tr>
-            <tr>
-              <td>Word-by-word highlighting</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-            </tr>
-            <tr>
-              <td>Tap any word to hear it</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-            </tr>
-            <tr>
-              <td>Dyslexia font support</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-            </tr>
-            <tr>
-              <td>Works offline</td>
-              <td class="highlight-col"><span class="check">&#10003;</span></td>
-              <td><span class="check">&#10003;</span></td>
-              <td><span class="cross">&#10005;</span></td>
-              <td><span class="check">&#10003;</span></td>
-            </tr>
-            <tr>
-              <td>Starting price</td>
-              <td class="highlight-col"><strong>Free</strong></td>
-              <td>$5.99/mo</td>
-              <td>$9.99/mo</td>
-              <td>Subscription</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SOCIAL PROOF
-       ========================================== -->
-  <section class="social-proof" id="reviews">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">What Parents Say</span>
-        <h2 class="section-title">Loved by families everywhere</h2>
-      </div>
-      <div class="testimonials">
-        <div class="testimonial-card fade-in">
-          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p class="testimonial-card__quote">"My daughter has her favorite books she wants read over and over. Now she can listen to them anytime, and I've noticed her pointing at words and sounding them out on her own."</p>
-          <p class="testimonial-card__author">Sarah M.</p>
-          <p class="testimonial-card__role">Mom of two, ages 3 & 5</p>
-        </div>
-        <div class="testimonial-card fade-in">
-          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p class="testimonial-card__quote">"As a speech therapist, I recommend StoryGlow to parents. The word-level highlighting combined with tap-to-hear is exactly what early readers need. The dyslexia font option is a thoughtful touch."</p>
-          <p class="testimonial-card__author">Dr. Emily Chen</p>
-          <p class="testimonial-card__role">Pediatric Speech-Language Pathologist</p>
-        </div>
-        <div class="testimonial-card fade-in">
-          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p class="testimonial-card__quote">"We have so many beautiful picture books that were just sitting on the shelf. StoryGlow brought them all back to life. My son loves the page-turning animation — he thinks it's real magic."</p>
-          <p class="testimonial-card__author">James P.</p>
-          <p class="testimonial-card__role">Dad, homeschool family</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SCREENSHOTS GALLERY
-       ========================================== -->
-  <section class="screenshots" id="screenshots">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">App Gallery</span>
-        <h2 class="section-title">See StoryGlow in action</h2>
-      </div>
-    </div>
-    <div class="screenshots__scroll">
-      <div class="screenshot-item">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-library.png" alt="StoryGlow library view showing book covers" loading="lazy">
-          </div>
-        </div>
-        <p class="screenshot-item__caption">Your personal library</p>
-      </div>
-      <div class="screenshot-item">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-scanning.png" alt="Scanning a book page with the camera" loading="lazy">
-          </div>
-        </div>
-        <p class="screenshot-item__caption">Scan any book</p>
-      </div>
-      <div class="screenshot-item">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-reader.png" alt="Reading view with highlighted words" loading="lazy">
-          </div>
-        </div>
-        <p class="screenshot-item__caption">Read with highlights</p>
-      </div>
-      <div class="screenshot-item">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-word-tap.png" alt="Tapping a word to hear it spoken" loading="lazy">
-          </div>
-        </div>
-        <p class="screenshot-item__caption">Tap any word</p>
-      </div>
-      <div class="screenshot-item">
-        <div class="phone-mockup">
-          <div class="phone-mockup__notch"></div>
-          <div class="phone-mockup__screen">
-            <img src="images/screenshot-parent.png" alt="Parent mode dashboard" loading="lazy">
-          </div>
-        </div>
-        <p class="screenshot-item__caption">Parent insights</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       PRICING
-       ========================================== -->
-  <section class="pricing" id="pricing">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">Pricing</span>
-        <h2 class="section-title">Start free, upgrade when you're ready</h2>
-        <p class="section-subtitle">Try StoryGlow with 3 free books. No credit card needed. Upgrade anytime for unlimited books and premium features.</p>
-      </div>
-      <div class="pricing__cards fade-in">
-        <div class="pricing-card">
-          <h3 class="pricing-card__name">Monthly</h3>
-          <p class="pricing-card__price">$9.99</p>
-          <p class="pricing-card__period">per month</p>
-          <ul class="pricing-card__features">
-            <li>Unlimited book scans</li>
-            <li>Premium narrator voices</li>
-            <li>Word-by-word highlighting</li>
-            <li>Tap-to-hear on every word</li>
-            <li>OpenDyslexic font</li>
-            <li>Cancel anytime</li>
-          </ul>
-          <a href="https://apps.apple.com/app/storyglow/idYOUR_APP_ID" class="btn btn--cta" style="width: 100%;">Get Started</a>
-        </div>
-        <div class="pricing-card pricing-card--popular">
-          <span class="pricing-card__badge">Save 33%</span>
-          <h3 class="pricing-card__name">Yearly</h3>
-          <p class="pricing-card__price">$79.99</p>
-          <p class="pricing-card__period">per year ($6.67/month)</p>
-          <ul class="pricing-card__features">
-            <li>Everything in Monthly</li>
-            <li>Save $39.89 per year</li>
-            <li>Best value for families</li>
-            <li>Priority support</li>
-            <li>Early access to new features</li>
-            <li>Cancel anytime</li>
-          </ul>
-          <a href="https://apps.apple.com/app/storyglow/idYOUR_APP_ID" class="btn btn--cta" style="width: 100%;">Get Started — Best Value</a>
-        </div>
-      </div>
-      <div class="pricing__free-note fade-in">
-        <strong>Free tier included:</strong> Try StoryGlow with up to 3 books at no cost. No time limit. Upgrade only when you want more.
-      </div>
-      <div class="pricing__reassurance fade-in">
-        <span class="pricing__reassurance-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Secure via Apple
-        </span>
-        <span class="pricing__reassurance-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
-          Cancel anytime
-        </span>
-        <span class="pricing__reassurance-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-          No data collected
-        </span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       FAQ
-       ========================================== -->
-  <section class="faq" id="faq">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="section-label">FAQ</span>
-        <h2 class="section-title">Questions? We have answers.</h2>
-      </div>
-      <div class="faq__list fade-in">
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            Is StoryGlow a subscription or one-time purchase?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>StoryGlow offers a free tier (3 books, no time limit) and optional subscriptions: $9.99/month or $79.99/year (save 33%). Subscriptions are billed through Apple and can be cancelled anytime in your iPhone's Settings. If your subscription lapses, you keep access to books you've already scanned — you just can't add new ones beyond the free limit.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            What books does it work with?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>Any physical children's book with printed text. Just open the book, scan each page with your camera, and StoryGlow handles the rest. It works best with picture books and early readers. Handwritten text and very decorative fonts may have lower accuracy.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            Does it work offline?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>Yes. After you scan a book, everything — narration, highlighting, word tap — works completely offline. No internet connection needed. Perfect for car trips, flights, or anywhere without Wi-Fi.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            What devices are supported?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>StoryGlow requires an iPhone or iPad running iOS 17.0 or later. It works on all iPhones from iPhone XS onward and all iPads with an A12 chip or newer.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            Is my child's data private?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>Absolutely. StoryGlow stores all data — scanned images, text, and audio — on your device only. Nothing is uploaded to any server. We don't collect analytics, don't track usage, and don't create user accounts. The app is designed to be COPPA-compliant. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            How does the free tier work?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>Download StoryGlow and scan up to 3 books completely free — no time limit, no credit card required. You get all features: narration, highlighting, word tap, dyslexia font, everything. When you want to add more books, upgrade to a subscription.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__question" aria-expanded="false">
-            How do I cancel my subscription?
-            <span class="faq-item__icon">+</span>
-          </button>
-          <div class="faq-item__answer">
-            <p>Open Settings on your iPhone, tap your name at the top, then Subscriptions. Find StoryGlow and tap Cancel Subscription. You'll keep access until the end of your current billing period. Books you've already scanned remain accessible on the free tier (up to 3).</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       FINAL CTA
-       ========================================== -->
-  <section class="final-cta">
-    <div class="container">
-      <h2 class="final-cta__title">Give your child the gift of reading</h2>
-      <p class="final-cta__subtitle">Every book on your shelf is an adventure waiting to happen. Start with 3 free books today.</p>
-      <a href="https://apps.apple.com/app/storyglow/idYOUR_APP_ID" class="btn btn--cta btn--large">Download StoryGlow — It's Free</a>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       FOOTER
-       ========================================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__brand">Story<span class="glow">Glow</span></div>
-      <nav class="footer__links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="mailto:support@storyglow.app">Support</a>
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="brand" href="index.html" aria-label="StoryGlow home">
+        <img src="images/app-icon-128.png" alt="" width="40" height="40">
+        <span>StoryGlow</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li class="nav-cta"><a class="btn btn--cta btn--small" href="https://apps.apple.com/app/idYOUR_APP_ID">Get the app</a></li>
+        </ul>
       </nav>
-      <p class="footer__copyright">&copy; 2026 StoryGlow. All rights reserved.</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__wash" src="images/hero-bg.jpg" alt="" width="1600" height="678" fetchpriority="high">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">For iPhone and iPad</span>
+          <h1 id="hero-title">Your child's own books, read&nbsp;aloud.</h1>
+          <p class="hero__lede">Photograph the pages of the picture books on your shelf. StoryGlow reads them aloud in a warm narrator voice and lights up each word as it's spoken, so your child can follow along, and tap any word to hear it again.</p>
+          <div class="cta-row">
+            <a class="btn btn--cta" href="https://apps.apple.com/app/idYOUR_APP_ID">Download on the App Store</a>
+            <a class="btn btn--ghost" href="#how-it-works">See how it works</a>
+          </div>
+          <ul class="checklist">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>3 books free, every feature</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>Works offline</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>No account, ads or tracking</li>
+          </ul>
+        </div>
+
+        <div class="book-scene" role="img" aria-label="Illustration of a picture-book page that reads: Little Owl looked up at the big, round moon and smiled. The word moon is highlighted in gold as it is read aloud.">
+          <div class="book-page book-page--animated">
+            <svg class="book-page__art" viewBox="0 0 360 190" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2B2466"/>
+                  <stop offset="1" stop-color="#5B4FCF"/>
+                </linearGradient>
+              </defs>
+              <rect width="360" height="190" fill="url(#sky)"/>
+              <circle cx="276" cy="54" r="30" fill="#FFF3C4"/>
+              <circle cx="266" cy="46" r="5" fill="#F4E3A1"/>
+              <circle cx="284" cy="64" r="3.5" fill="#F4E3A1"/>
+              <g fill="#FFFFFF">
+                <circle cx="40" cy="30" r="1.6"/><circle cx="92" cy="58" r="1.2"/><circle cx="150" cy="24" r="1.8"/>
+                <circle cx="204" cy="70" r="1.2"/><circle cx="330" cy="24" r="1.4"/><circle cx="118" cy="96" r="1"/>
+                <circle cx="62" cy="88" r="1.2"/><circle cx="226" cy="30" r="1"/>
+              </g>
+              <path d="M0 150 C 70 118, 130 132, 190 146 S 300 128, 360 140 V190 H0z" fill="#3F3596"/>
+              <path d="M0 166 C 80 150, 170 172, 250 160 S 330 154, 360 160 V190 H0z" fill="#2A2470"/>
+              <path d="M34 190 C 40 150, 52 120, 58 96" stroke="#3B2A1A" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M56 116 C 80 110, 104 112, 124 118" stroke="#3B2A1A" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <g transform="translate(92 84)">
+                <ellipse cx="0" cy="14" rx="17" ry="20" fill="#B84A00"/>
+                <ellipse cx="0" cy="20" rx="10" ry="12" fill="#FF8C42"/>
+                <path d="M-15 -2 L-12 -14 L-5 -4 Z M15 -2 L12 -14 L5 -4 Z" fill="#B84A00"/>
+                <circle cx="-6.5" cy="2" r="6" fill="#FFFDF7"/><circle cx="6.5" cy="2" r="6" fill="#FFFDF7"/>
+                <circle cx="-5.5" cy="1" r="2.8" fill="#2D2D3A"/><circle cx="7.5" cy="1" r="2.8" fill="#2D2D3A"/>
+                <path d="M-2.5 8 L0 12 L2.5 8 Z" fill="#FFD27A"/>
+              </g>
+            </svg>
+            <p class="book-page__text" aria-hidden="true">
+              <span class="word" style="--i:0">Little</span> <span class="word" style="--i:1">Owl</span> <span class="word" style="--i:2">looked</span> <span class="word" style="--i:3">up</span> <span class="word" style="--i:4">at</span> <span class="word" style="--i:5">the</span> <span class="word" style="--i:6">big</span>, <span class="word" style="--i:7">round</span> <span class="word is-lit" style="--i:8">moon</span> <span class="word" style="--i:9">and</span> <span class="word" style="--i:10">smiled</span>.
+            </p>
+            <span class="book-page__number" aria-hidden="true">7</span>
+          </div>
+          <span class="tap-bubble" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>
+            Tap any word
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">From your bookshelf to storytime in three steps</h2>
+          <p>StoryGlow works with the printed books you already own. No catalogue, no approved titles list.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <img src="images/step-scan.jpg" alt="A parent holding a phone over an open picture book to photograph the page" width="1200" height="654" loading="lazy">
+            <div class="step__body">
+              <span class="step__num" aria-hidden="true">1</span>
+              <h3>Photograph the pages</h3>
+              <p>Snap each page with the camera, or choose photos you've already taken with the system photo picker. StoryGlow straightens the pages for you.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <img src="images/step-listen.jpg" alt="A child wearing headphones, smiling at an open book in a cosy reading nook" width="1200" height="654" loading="lazy">
+            <div class="step__body">
+              <span class="step__num" aria-hidden="true">2</span>
+              <h3>StoryGlow gets it ready</h3>
+              <p>The text is recognised and the narration is recorded right on your device. When it's done, the new book lands on your shelf with a burst of confetti.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <img src="images/step-learn.jpg" alt="A child's finger pointing to the word 'Adventure' on a hand-drawn book page" width="1200" height="654" loading="lazy">
+            <div class="step__body">
+              <span class="step__num" aria-hidden="true">3</span>
+              <h3>Read it together</h3>
+              <p>Press play and each word lights up as it's read. Tap any word to hear it on its own, and swipe to turn the page with a real page curl.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section--surface" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2 id="features-title">Made for little readers, run by grown-ups</h2>
+          <p>Every feature is included in the free version. No ads and nothing to distract from the story.</p>
+        </div>
+        <ul class="cards">
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 19h18"/><rect x="3" y="9" width="10" height="6" rx="1.5"/><path d="M16 12h5"/></svg></div>
+            <h3>Word-by-word highlighting</h3>
+            <p>A gold highlight follows the narrator from word to word, so children connect the sounds they hear with the words on the page.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg></div>
+            <h3>Tap any word</h3>
+            <p>Curious about a word? Tap it to hear it spoken, with a little sparkle. Perfect for "what does that say?" moments.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg></div>
+            <h3>Pages that turn like paper</h3>
+            <p>Swipe to turn the page with a page-curl and a soft page-turn sound. Narration pauses while the page turns.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div>
+            <h3>Narrated on your device</h3>
+            <p>Choose from 11 natural narrator voices or Apple's built-in voices. Narration is generated on your iPhone or iPad, not on a server.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Parent Mode</h3>
+            <p>Settings, your library, voice choice, purchases and reading insights sit behind Face&nbsp;ID, Touch&nbsp;ID or a 4-digit PIN, out of reach of little fingers.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg></div>
+            <h3>Works offline</h3>
+            <p>Scanning, narration and reading all happen on the device, so StoryGlow works in the car, on a plane, or anywhere without Wi-Fi.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Voices -->
+    <section class="section" id="voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Narrators</span>
+          <h2 id="voices-title">Eleven storytellers, all in the box</h2>
+          <p>Each voice is generated entirely on your device by an open-source text-to-speech model that comes with the app. Every voice is included in the free version.</p>
+        </div>
+        <ul class="voices">
+          <li class="voice"><span class="voice__dot" aria-hidden="true">E</span><span><strong>Everly</strong><span class="voice__desc">Soft, relaxed</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">H</span><span><strong>Hadley</strong><span class="voice__desc">Kind, even-toned</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">J</span><span><strong>Juniper</strong><span class="voice__desc">Cheerful, warm</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">B</span><span><strong>Bryony</strong><span class="voice__desc">Rich, gentle (British)</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">T</span><span><strong>Tilly</strong><span class="voice__desc">Bright, welcoming (British)</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">S</span><span><strong>Sterling</strong><span class="voice__desc">Warm, theatrical</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">T</span><span><strong>Trevor</strong><span class="voice__desc">Buoyant, resonant</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">H</span><span><strong>Hugh</strong><span class="voice__desc">Soft, sincere (British)</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">S</span><span><strong>Spencer</strong><span class="voice__desc">Slow, patient (British)</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">F</span><span><strong>Fairy Godmother</strong><span class="voice__desc">Kind storybook character</span></span></li>
+          <li class="voice"><span class="voice__dot" aria-hidden="true">A</span><span><strong>Master Aldric</strong><span class="voice__desc">Wise old wizard</span></span></li>
+        </ul>
+        <p class="note">Prefer a voice you already know? StoryGlow can also narrate with the voices built into iOS and iPadOS.</p>
+      </div>
+    </section>
+
+    <!-- Privacy & accessibility -->
+    <section class="section section--tint" id="privacy" aria-labelledby="privacy-title">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Private by design</span>
+          <h2 id="privacy-title">Your family's books stay on your device</h2>
+          <p>StoryGlow doesn't have servers to send anything to. The pages you photograph, the text StoryGlow reads and the narration it records are all kept on your iPhone or iPad.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>No account or sign-up</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>No ads, analytics or tracking</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>Text recognition and narration happen on the device</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>App Store privacy label: Data Not Collected</span></li>
+          </ul>
+          <p style="margin-top:var(--lg)"><a href="privacy.html">Read the privacy policy</a></p>
+        </div>
+        <div class="panel reveal" id="accessibility">
+          <h3>Built for every reader</h3>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span><strong>Adjustable reading speed</strong> slows the narrator down for new readers.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span><strong>Magnify Active Word</strong> shows a larger copy of the word being read.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span><strong>VoiceOver</strong> labels throughout, and Reduce Motion is respected.</span></li>
+          </ul>
+          <p style="margin:var(--lg) 0 0"><a href="support.html#accessibility">More about accessibility</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2 id="pricing-title">Start free. Upgrade only for more books.</h2>
+          <p>The free version has every feature and every voice. StoryGlow Pro removes the 3-book limit.</p>
+        </div>
+        <div class="plans">
+          <article class="plan" aria-labelledby="plan-free">
+            <h3 id="plan-free">Free</h3>
+            <p class="plan__price">$0</p>
+            <p class="plan__sub">No time limit, no payment details needed.</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>Up to 3 books in your library</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>Every feature, including Parent Mode and reading insights</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>All 11 narrator voices and Apple's built-in voices</span></li>
+            </ul>
+            <a class="btn btn--ghost" href="https://apps.apple.com/app/idYOUR_APP_ID">Download free</a>
+          </article>
+          <article class="plan plan--pro" aria-labelledby="plan-pro">
+            <span class="plan__badge">Unlimited books</span>
+            <h3 id="plan-pro">StoryGlow Pro</h3>
+            <p class="plan__price">$3.99 <small>/ month</small></p>
+            <p class="plan__sub">or $29.99 / year (about $2.50 a month, 37% less than monthly). Each plan starts with a 7-day free trial for new subscribers.</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>Add as many books as you like</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>Everything in Free</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg><span>If you cancel, every book you've added stays readable</span></li>
+            </ul>
+            <a class="btn btn--cta" href="https://apps.apple.com/app/idYOUR_APP_ID">Start your free trial</a>
+          </article>
+        </div>
+        <p class="fine-print">US prices shown; prices may vary by region and the App Store shows the price in your currency. Subscribe in the app under Parent Mode. Payment is charged to your Apple ID when you confirm, or when the free trial ends. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel any time in your Apple ID subscription settings. See the <a href="terms.html">Terms of Use</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--surface" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Questions</span>
+          <h2 id="faq-title">Good to know</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Which books work with StoryGlow?</summary>
+            <div><p>Printed children's books. Picture books and early readers with clear type work best. Handwriting, very decorative lettering, or words set into busy illustrations may not be recognised perfectly; you can correct the text of any page in Parent Mode.</p></div>
+          </details>
+          <details>
+            <summary>Do I need an internet connection?</summary>
+            <div><p>No. Text recognition, narration and reading all happen on your device. You only need a connection to download the app and to subscribe or restore a purchase.</p></div>
+          </details>
+          <details>
+            <summary>Which devices are supported?</summary>
+            <div><p>iPhone and iPad running iOS or iPadOS 18.6 or later.</p></div>
+          </details>
+          <details>
+            <summary>Who is StoryGlow for?</summary>
+            <div><p>Young children, roughly ages 3 to 7, reading together with a parent or carer. A grown-up sets up the books; children press play, follow the highlighted words, tap words and turn pages.</p></div>
+          </details>
+          <details>
+            <summary>What happens if I cancel StoryGlow Pro?</summary>
+            <div><p>Every book already in your library stays readable. You just can't add more than 3 books until you subscribe again.</p></div>
+          </details>
+          <details>
+            <summary>Is my child's data private?</summary>
+            <div><p>Yes. StoryGlow has no account, no analytics and no advertising, and nothing you scan leaves your device. The <a href="privacy.html">privacy policy</a> lists exactly what the app stores on your device.</p></div>
+          </details>
+        </div>
+        <p class="faq-more">More answers, including forgotten PINs and restoring purchases, are on the <a href="support.html">Support page</a>.</p>
+      </div>
+    </section>
+
+    <!-- Final call to action -->
+    <section class="band" aria-labelledby="band-title">
+      <img class="band__photo" src="images/bedtime-scene.jpg" alt="" width="1200" height="654" loading="lazy">
+      <div class="container">
+        <h2 id="band-title">Bring the bookshelf to life</h2>
+        <p>Try StoryGlow with three of your child's favourite books, free.</p>
+        <a class="btn btn--cta" href="https://apps.apple.com/app/idYOUR_APP_ID">Download on the App Store</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html" aria-label="StoryGlow home">
+        <img src="images/app-icon-128.png" alt="" width="40" height="40">
+        <span>StoryGlow</span>
+      </a>
+      <nav aria-label="Legal and support">
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Making Things LLC. <a href="https://www.getmakingthings.com/">More from Making Things</a></p>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
