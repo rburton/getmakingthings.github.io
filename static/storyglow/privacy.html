@@ -26,7 +26,7 @@
           <li><a href="index.html#how-it-works">How it works</a></li>
           <li><a href="index.html#pricing">Pricing</a></li>
           <li><a href="support.html">Support</a></li>
-          <li class="nav-cta"><a class="btn btn--cta btn--small" href="https://apps.apple.com/app/idYOUR_APP_ID">Get the app</a></li>
+          <li class="nav-cta"><a class="btn btn--cta btn--small" href="index.html#pricing">See plans</a></li>
         </ul>
       </nav>
     </div>
@@ -34,7 +34,7 @@
 
   <main id="main" class="doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 16, 2026</p>
+    <p class="meta">Last updated: December 23, 2026</p>
 
     <p>This policy explains how the StoryGlow app for iPhone and iPad ("StoryGlow" or "the app") handles information. StoryGlow is published by Making Things LLC ("we", "us"). If you have any question about it, email <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a>.</p>
 
@@ -43,7 +43,7 @@
       <ul>
         <li>StoryGlow does not collect any data. Its App Store privacy label is <strong>Data Not Collected</strong>.</li>
         <li>The app makes no network requests of its own. We run no servers, and there are no accounts, analytics, crash reporting, advertising, tracking, or third-party SDKs that collect data.</li>
-        <li>Everything you scan, and everything StoryGlow creates from it, stays on your device. Nothing leaves it.</li>
+        <li>Everything you scan, and everything StoryGlow creates from it, stays on your device. The app never sends it anywhere.</li>
         <li>Delete a book to delete its data. Delete the app to delete all of its books and settings.</li>
       </ul>
     </section>
@@ -78,7 +78,7 @@
       <li>No tracking across apps or websites, and no data brokers.</li>
       <li>No location, contacts, device identifiers or IP addresses are collected by the app.</li>
       <li>No third-party SDKs that collect data are included.</li>
-      <li>The pages you photograph, the text recognised from them and the narration StoryGlow records are never uploaded.</li>
+      <li>The pages you photograph, the text recognised from them and the narration StoryGlow speaks are never uploaded.</li>
     </ul>
 
     <h2 id="permissions">2. Camera, photos and other permissions</h2>
@@ -99,7 +99,7 @@
           </tr>
           <tr>
             <th scope="row">Speech Recognition</th>
-            <td>StoryGlow asks for Speech Recognition permission so it can run Apple's Speech framework, set to on-device mode, on <em>its own generated narration audio</em>. This works out when each word is spoken so the highlighting stays in time. It is never used on the microphone.</td>
+            <td>Never used. The voice that reads the story also reports when each word is spoken, so StoryGlow does not ask for this permission. Older versions used it on their own narration audio, never on the microphone.</td>
           </tr>
           <tr>
             <th scope="row">Microphone</th>
@@ -118,7 +118,7 @@
     <ul>
       <li><strong>Page images</strong> you photograph or import.</li>
       <li><strong>Recognised text</strong> from those pages, including any corrections you make.</li>
-      <li><strong>Narration audio</strong> generated for each page, and the <strong>word timings</strong> used for highlighting.</li>
+      <li><strong>Living pictures</strong>: the outlines of things StoryGlow finds in a page's picture, and how you or your child chose for them to move.</li>
       <li><strong>Book titles and authors</strong> you type in.</li>
       <li><strong>Reading insights</strong>, such as reading time, pages read and books read, shown only in Parent Mode.</li>
       <li><strong>App preferences</strong>, such as your chosen voice, reading speed and accessibility settings, stored in the app's preferences (UserDefaults).</li>
@@ -128,13 +128,14 @@
     <h2 id="processing">4. How StoryGlow processes your books</h2>
     <ul>
       <li><strong>Text recognition</strong> runs on your device using Apple's Vision framework.</li>
-      <li><strong>Narration</strong> is generated on your device, either by an open-source text-to-speech model bundled with the app and run locally, or by Apple's built-in system voices. The audio is stored locally with the book.</li>
-      <li><strong>Word timing</strong> uses Apple's Speech framework in on-device mode on StoryGlow's own narration audio, as described above.</li>
+      <li><strong>Living pictures</strong> are made on your device. Apple's Vision framework and an open-source model bundled with the app find and outline things in the drawings. On devices that support it, Apple's on-device language model helps to tell what they are. Your pictures are not sent anywhere.</li>
+      <li><strong>Narration</strong> is generated on your device, either by an open-source text-to-speech model bundled with the app and run locally, or by Apple's built-in system voices. It is spoken live each time a book is read, and no recording is saved.</li>
+      <li><strong>Word timing</strong> comes from the voice itself as it speaks, on your device.</li>
     </ul>
     <p>Because all of this happens on the device, StoryGlow works without an internet connection.</p>
 
     <h2 id="purchases">5. Purchases</h2>
-    <p>StoryGlow Pro subscriptions are sold and handled entirely by Apple through the App Store (StoreKit). We never see your name, Apple ID, or payment details. Apple tells the app on your device whether a subscription is active so it can lift the 3-book limit. Apple's handling of purchases is covered by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
+    <p>Subscriptions are sold and handled entirely by Apple through the App Store (StoreKit). We never see your name, Apple ID, or payment details. Apple tells the app on your device whether a subscription is active so it can open. Apple's handling of purchases is covered by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
 
     <h2 id="children">6. Children's privacy</h2>
     <p>StoryGlow is made for young children to use together with a parent or carer, and it is designed to comply with the U.S. Children's Online Privacy Protection Act (COPPA) and similar children's privacy laws in other countries.</p>
@@ -147,7 +148,7 @@
     <h2 id="retention">7. Keeping and deleting data</h2>
     <p>Data stays on your device until you delete it:</p>
     <ul>
-      <li><strong>Delete a book:</strong> in Parent Mode, open <span class="path">Settings → Manage Library</span>, swipe left on the book and tap <strong>Delete</strong>. This removes its page images, text, narration audio and word timings.</li>
+      <li><strong>Delete a book:</strong> in Parent Mode, open <span class="path">Settings → Manage Library</span>, swipe left on the book and tap <strong>Delete</strong>. This removes its page images and text.</li>
       <li><strong>Delete everything:</strong> deleting the StoryGlow app from your device removes all of its books, settings and reading insights.</li>
     </ul>
     <p>Because nothing is sent to us, we hold no data about you or your child, so there is nothing for us to delete on our side. You are still welcome to contact us at <a href="mailto:support@getmakingthings.com">support@getmakingthings.com</a> with any privacy or deletion question.</p>
@@ -157,6 +158,7 @@
 
     <h2 id="sharing">9. Sharing and sale of data</h2>
     <p>We do not sell, rent, share or disclose any personal information, because we don't collect any.</p>
+    <p>In Parent Mode, <strong>Share Our Week</strong> makes a picture of your week's reading that you can send to someone. It leaves your device only if you choose to send it, through Apple's share sheet, to the person or app you pick.</p>
 
     <h2 id="security">10. Security</h2>
     <p>StoryGlow's data is kept inside the app's sandboxed storage, which iOS isolates from other apps and encrypts on devices protected by a passcode. The Parent Mode PIN is kept in the iOS Keychain.</p>
