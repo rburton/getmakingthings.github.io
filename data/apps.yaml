@@ -30,3 +30,9 @@
   tagline: Hear any page read aloud, with each word highlighted as it is spoken.
   color: "#FF9F7A"
   kids: false
+- name: Kids Mode
+  url: /kidsmode/
+  icon: /kidsmode/assets/icon-512.png
+  tagline: Lock your private apps in one tap before you lend your phone to a child.
+  color: "#5B3FD6"
+  kids: false
