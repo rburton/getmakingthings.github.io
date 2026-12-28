@@ -3,6 +3,7 @@
 /resources/_gen/
 .hugo_build.lock
 hugo_stats.json
+static/stats.html
 
 # macOS
 .DS_Store

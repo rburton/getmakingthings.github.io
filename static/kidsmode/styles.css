@@ -70,7 +70,8 @@ nav a:hover { text-decoration: underline; }
 .hero::after { width: 130%; height: 420px; right: -50%; bottom: -290px; background: var(--hill-2); }
 .hero .wrap { position: relative; z-index: 1; display: grid; gap: 30px; }
 .hero-copy { padding-bottom: 24px; }
-.cta { display: inline-block; background: var(--blue); color: #fff; font-weight: 800; border-radius: 999px; padding: 15px 28px; margin-top: 12px; }
+.store-badge { display: inline-block; margin-top: 12px; line-height: 0; }
+.store-badge img { width: 180px; height: 60px; }
 .hero-art { position: relative; margin: 0 auto; width: min(330px, 78vw); height: 520px; }
 .hero-art .wave { position: absolute; z-index: 2; width: 190px; left: -96px; bottom: 26px; }
 .phone { border-radius: 46px; border: 9px solid #12172A; background: #12172A; box-shadow: 0 30px 60px var(--shadow); overflow: hidden; }
