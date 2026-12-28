@@ -1,17 +1,17 @@
 # Apps shown on the homepage and the /apps/ listing.
 # kids: true marks apps made for children.
-- name: Santa Hotline
-  url: /santatime/
-  icon: /santatime/assets/img/app-icon.jpg
-  tagline: Christmas video calls from Santa and friends, and a phone call with Santa himself.
-  color: "#C8212D"
-  kids: true
 - name: Handshot
   url: /handshot/
   icon: /handshot/app-icon.png
   tagline: Hands-free photos and video. Raise your palm and your iPhone takes the shot.
   color: "#7C3AED"
   kids: false
+- name: Santa Hotline
+  url: /santatime/
+  icon: /santatime/assets/img/app-icon.jpg
+  tagline: Christmas video calls from Santa and friends, and a phone call with Santa himself.
+  color: "#C8212D"
+  kids: true
 - name: Flushable
   url: /flushable/
   icon: /flushable/assets/icon-512.png
