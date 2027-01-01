@@ -36,3 +36,9 @@
   tagline: Lock your private apps in one tap before you lend your phone to a child.
   color: "#5B3FD6"
   kids: false
+- name: SnapRoll
+  url: /snaproll/
+  icon: /snaproll/assets/icon-512.png
+  tagline: A disposable camera for kids. Their pictures never land in your Photos.
+  color: "#FFC93C"
+  kids: true
