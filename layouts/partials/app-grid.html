@@ -1,5 +1,6 @@
 <ul class="app-grid">
   {{ range hugo.Data.apps }}
+    {{ if ne .published false }}
     <li>
       <a href="{{ .url }}" class="app-card">
         {{ with .icon }}
@@ -13,5 +14,6 @@
         </span>
       </a>
     </li>
+    {{ end }}
   {{ end }}
 </ul>

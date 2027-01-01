@@ -1,5 +1,6 @@
 # Apps shown on the homepage and the /apps/ listing.
 # kids: true marks apps made for children.
+# published: false hides an app from both lists until it is out. Its pages in static/ stay live.
 - name: Handshot
   url: /handshot/
   icon: /handshot/app-icon.png
@@ -32,12 +33,14 @@
   kids: false
 - name: Kids Mode
   url: /kidsmode/
+  published: false
   icon: /kidsmode/assets/icon-512.png
   tagline: Lock your private apps in one tap before you lend your phone to a child.
   color: "#5B3FD6"
   kids: false
 - name: SnapRoll
   url: /snaproll/
+  published: false
   icon: /snaproll/assets/icon-512.png
   tagline: A disposable camera for kids. Their pictures never land in your Photos.
   color: "#FFC93C"
